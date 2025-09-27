@@ -1,0 +1,19 @@
+{
+  "entryFile": "src/server.ts",
+  "noImplicitAdditionalProperties": "ignore",
+  "controllerPathGlobs": ["src/controllers/**/*Controller.ts"],
+  "spec": {
+    "outputDirectory": "dist",
+    "specVersion": 3,
+    "specFileBaseName": "swagger",
+    "yaml": true,
+    "name": "Todo API",
+    "description": "A simple Todo API built with tsoa",
+    "version": "1.0.0"
+  },
+  "routes": {
+    "routesDir": "src",
+    "routesFileName": "routes.ts",
+    "noImplicitAdditionalProperties": "ignore"
+  }
+}
